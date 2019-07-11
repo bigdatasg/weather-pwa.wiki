@@ -1,4 +1,4 @@
-### Welcome to the my-first-pwapp wiki
+### Welcome to the weather-pwa wiki
 
 #### Introduction / About Progressive Web Apps
 [Introduction](https://github.com/bigdatasg/weather-pwa/wiki/Introduction)
